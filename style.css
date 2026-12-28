@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #fff6ea; color: #33231a; }
+header { background: linear-gradient(90deg, #d9480f, #f08c00); color: #fff; padding: 14px; text-align: center; }
+h1 { margin: 0; font-size: 1.4rem; }
+h2 { font-size: 1.1rem; margin: 22px 0 10px; }
+h3 { margin: 0 0 6px; font-size: 1rem; }
+main { max-width: 960px; margin: auto; padding: 14px; }
+.grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.card { background: #fff; border: 1px solid #f3d3b0; border-radius: 12px; padding: 12px; }
+.card p { margin: 4px 0; font-size: .9rem; }
+.stats { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
+.stats b { display: block; font-size: 1.15rem; }
+button, input, select { font: inherit; border-radius: 8px; padding: 7px 10px; border: 1px solid #d9b38c; max-width: 100%; }
+button { background: #d9480f; color: #fff; border: 0; cursor: pointer; margin: 3px 3px 0 0; }
+button.alt { background: #2b8a3e; }
+button:disabled { background: #bbb; cursor: default; }
+input[type=number] { width: 100px; }
+.big { width: 100%; padding: 12px; margin-top: 18px; font-size: 1.1rem; }
+.event { border: 2px solid #f08c00; background: #fff3bf; }
+#toast { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); background: #33231a; color: #fff;
+  padding: 10px 16px; border-radius: 10px; width: max-content; max-width: 92%; white-space: pre-line; display: none; }
